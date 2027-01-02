@@ -14,7 +14,7 @@ CineClub is a simple movie management website developed using PHP. The project d
 
 ## 3. Project Structure
 
-| File | Description |
+| **File** | **Description** |
 |---|---|
 | `index.php` | Homepage – introduces the CineClub project. |
 | `read.php` | READ – displays the movie list using `foreach`. |
@@ -29,18 +29,18 @@ CineClub is a simple movie management website developed using PHP. The project d
 
 ## 5. Demo Links
 
-> Start Apache in XAMPP before accessing these links.
+> Start Apache in XAMPP before accessing these links. These links work locally on the computer where the project is running.
 
-- [Homepage – CineClub](http://localhost/INS3064-AHCMN-Topic07/tuan-01/index.php)
-- [READ – View Movie List](http://localhost/INS3064-AHCMN-Topic07/tuan-01/read.php)
-- [CREATE – Add New Movie](http://localhost/INS3064-AHCMN-Topic07/tuan-01/create.php)
+- [Homepage – CineClub](http://localhost/INS3064-DuongBaoAn/tuan-01/index.php)
+- [READ – View Movie List](http://localhost/INS3064-DuongBaoAn/tuan-01/read.php)
+- [CREATE – Add New Movie](http://localhost/INS3064-DuongBaoAn/tuan-01/create.php)
 
 ## 6. How to Run
 
 1. Install and open XAMPP.
 2. Start Apache.
-3. Place the project folder inside `htdocs`.
-4. Open the demo links above in a web browser.
+3. Place the project folder `INS3064-DuongBaoAn` inside the `htdocs` directory.
+4. Open one of the demo links above in a web browser.
 
 ## 7. OBS Demonstration Video
 
@@ -48,4 +48,4 @@ CineClub is a simple movie management website developed using PHP. The project d
 
 ## 8. Repository
 
-[GitHub – INS3064-AHCMN-Topic07](https://github.com/tduc1803/INS3064-AHCMN-Topic07)
+[GitHub – INS3064-DuongBaoAn](https://github.com/duongan06/INS3064-DuongBaoAn)

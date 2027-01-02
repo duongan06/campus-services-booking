@@ -1,51 +1,49 @@
 # INS3064 – Week 1 Assignment
 
 ## 1. Project Information
-
 - **Project name:** CineClub
 - **Student name:** Dương Bảo An
+- **Course:** INS3064
 - **Topic:** Topic 07
 - **Programming language:** PHP
 - **Development environment:** XAMPP
 
 ## 2. Project Overview
+CineClub is a simple movie management website developed using PHP. This project demonstrates basic PHP concepts, including variables, constants, arrays, loops, form handling, and displaying data.
 
-CineClub is a simple movie management website developed using PHP. The project demonstrates basic PHP concepts, including variables, constants, arrays, loops, form handling, and data output.
+## 3. Main Features
 
-## 3. Project Structure
+- **Homepage (`index.php`):** Displays project and student information.
+- **Read Movies (`read.php`):** Displays the movie list using PHP arrays and `foreach`.
+- **Create Movie (`create.php`):** Allows users to enter and add a movie name using a POST form.
+- **Input Validation:** Checks empty input and safely displays user input using `htmlspecialchars()`.
 
-| **File** | **Description** |
-|---|---|
-| `index.php` | Homepage – introduces the CineClub project. |
-| `read.php` | READ – displays the movie list using `foreach`. |
-| `create.php` | CREATE – allows users to add movies through a POST form. |
+## 4. Project Structure
 
-## 4. Main Features
+```text
+tuan-01/
+├── index.php
+├── read.php
+├── create.php
+└── README.md
+```
 
-- **Homepage:** Displays basic project information.
-- **READ – Movie List:** Displays movies stored in a PHP array.
-- **CREATE – Add Movie:** Allows users to enter and add a new movie to the list.
-- **Input Validation:** Handles empty input and safely displays user-provided content using `htmlspecialchars()`.
+## 5. How to Run
 
-## 5. Demo Links
+1. Copy the project folder into `C:\xampp\htdocs`.
+2. Start Apache in XAMPP Control Panel.
+3. Open the following URL in your browser:
 
-> Start Apache in XAMPP before accessing these links. These links work locally on the computer where the project is running.
+   `http://localhost/INS3064-DuongBaoAn/tuan-01/index.php`
 
-- [Homepage – CineClub](http://localhost/INS3064-DuongBaoAn/tuan-01/index.php)
-- [READ – View Movie List](http://localhost/INS3064-DuongBaoAn/tuan-01/read.php)
-- [CREATE – Add New Movie](http://localhost/INS3064-DuongBaoAn/tuan-01/create.php)
+## 6. Demo Video
 
-## 6. How to Run
+[Week 1 – CineClub Demo](https://drive.google.com/file/d/1Ein_tCyW7is9zukYcvZZT7QsT5-k8Mh8/view?usp=drive_link)
 
-1. Install and open XAMPP.
-2. Start Apache.
-3. Place the project folder `INS3064-DuongBaoAn` inside the `htdocs` directory.
-4. Open one of the demo links above in a web browser.
+## 7. Learning Outcomes
 
-## 7. OBS Demonstration Video
-
-[Watch Week 1 Demonstration Video](https://drive.google.com/file/d/1Ein_tCyW7is9zukYcvZZT7QsT5-k8Mh8/view?usp=drive_link)
-
-## 8. Repository
-
-[GitHub – INS3064-DuongBaoAn](https://github.com/duongan06/INS3064-DuongBaoAn)
+- Understand basic PHP syntax, variables, and constants.
+- Work with arrays and `foreach` loops.
+- Read and display data from an array.
+- Handle form submissions using the POST method.
+- Validate input and display data safely.
